@@ -1,0 +1,4 @@
+__include__:
+  - './rtdetr_r50vd_6x_pidray.yml'
+
+output_dir: ./output/rtdetr_r50vd_6x_pidray_baseline_full_seed2026

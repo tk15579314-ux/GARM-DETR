@@ -1,0 +1,24 @@
+__include__:
+  - './rtdetr_r50vd_6x_pidray.yml'
+
+output_dir: ./output/rtdetr_r50vd_6x_pidray_icqr_v22a_full_seed2026
+
+RTDETRTransformer:
+  eval_idx: -1
+  num_decoder_layers: 3
+  num_denoising: 100
+
+  # Final second-work setting:
+  # D2 training-time adaptive refinement modulation
+  icqr_enable: True
+  icqr_layer: 1
+  icqr_branch_dim: 64
+  icqr_init_bias: 2.0
+
+SetCriterion:
+  weight_dict:
+    loss_vfl: 1
+    loss_bbox: 5
+    loss_giou: 2
+    loss_rqe: 1
+  rqe_margin: 0.005

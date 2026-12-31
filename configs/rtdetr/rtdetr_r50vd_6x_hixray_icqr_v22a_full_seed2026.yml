@@ -1,0 +1,4 @@
+__include__:
+  - './rtdetr_r50vd_6x_hixray_icqr_v2.yml'
+
+output_dir: ./output/rtdetr_r50vd_6x_hixray_icqr_v22a_full_seed2026
