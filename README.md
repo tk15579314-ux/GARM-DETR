@@ -68,17 +68,11 @@ Run commands from the repository root.
 
     python tools/train.py -c configs/rtdetr/rtdetr_r50vd_6x_pidray_icqr_v22a_full_seed2026.yml --seed 2026
 
-The corresponding RT-DETR baseline configurations are also included.
+The corresponding RT-DETR baseline configurations are also included. The HiXray configuration uses the upstream RT-DETR backbone initialization.
 
 ## Evaluation
 
     python tools/train.py -c configs/rtdetr/rtdetr_r50vd_6x_hixray_icqr_v22a_full_seed2026.yml -r /path/to/your/checkpoint.pth --test-only
-
-## Model Weights
-
-Source code, experiment configurations, and dataset preparation utilities are provided. Trained GARM-DETR checkpoints are not distributed.
-
-Users can train their own models with the provided configurations. The HiXray configuration uses the upstream RT-DETR backbone initialization; those upstream weights are not included in this repository.
 
 ## Acknowledgements
 
